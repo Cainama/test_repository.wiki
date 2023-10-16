@@ -3,20 +3,27 @@ Para el correcto desarrollo del proyecto, hemos decidido repartir la carga de tr
 
 |           | Scrum Master | Product Owner | Arquitecto software | Analista | Diseñador de interfaz de usuario | Programador | Tester | Administrador de sistemas |
 | :-------: | :----------: | :-----------: | :-----------------: | :------: | :------------------------------: | :---------: | :----: | :-----------------------: |
-| **David** |   *****     |   Fila 1      |      Fila 1         | Fila 1   |            Fila 1               |   Fila 1    | Fila 1 |         Fila 1            |
-| **Candela** |   *****    |   Fila 2      |      Fila 2         | Fila 2   |            Fila 2               |   Fila 2    | Fila 2 |         Fila 2            |
-| **Manuel** |   *****     |   Fila 3      |      Fila 3         | Fila 3   |            Fila 3               |   Fila 3    | Fila 3 |         Fila 3            |
+| **David Brea Piñero** |   *****     |   *     |      ***         | *   |            ***               |   ***    | *** |         ***            |
+| **Candela Oviedo Laynez** |   *    |   *    |      ***         | *****   |            ***               |   ***    | *** |         ***            |
+| **Manuel Pedrajas Ochoa** |   *     |   *****      |      ***         | *   |            ***               |   ***    | *** |         ***            |
 
 
 # Roadmap del proyecto
 
-## v0.1a: 17/10/2023 - Entrega del Plan de Proyecto
+## v0.1: 17/10/2023 - Entrega del Plan de Proyecto
 Entrega de la planificación del proyecto con los roles asignados, el roadmap definido, las reuniones determinadas, acordados el significado de DONE, la gestión de conflictos y la selección de herramientas.
 
---- --- ---
+## v0.3: 14/11/2023 (aprox.)
+Proyecto con algunos módulos implementados, total o parcialmente.
+
+## v0.5: 28/11/2023 (aprox.)
+Proyecto con algunos módulos completamente implementados.
+
+## v0.8: 12/12/2023 (aprox.)
+Proyecto con todos los módulos implementados.
 
 ## v1.0: 11/01/2024 - Entrega del proyecto
-Entrega final del proyecto.
+Proyecto completo, con sus módulos implementados y su documentación actualizada.
 
 # Periodicidad y ubicación de reuniones
 Por defecto, se realizarán dos reuniones virtuales semanales, lunes y viernes. Se realizarán a través de la plataforma Discord.
@@ -46,5 +53,19 @@ Tarea realizada.
 Siempre que haya un conflicto en las versiones de los archivos, se contactará por el grupo de Telegram común para aclararlo.
 
 # Selección de herramientas
+
+## Herramientas de gestión y documentación
+- Github
+
+## Herramientas de comunicación
+- Telegram, para comunicación asíncrona.
+- Discord, para reuniones virtuales.
+
+## Herramientas de diseño y modelado
+- [PlantUML](https://plantuml.com/es/), para los diagramas de modelos.
+- [Wirefy](https://github.com/cjdsie/wirefy), para los wireframes y mockups.
+
+
+## Herramientas de desarrollo
 - Visual Studio Code
-    + Plugin Maven for Java
+    + Plugin: Maven for Java
